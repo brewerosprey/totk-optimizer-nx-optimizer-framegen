@@ -4,9 +4,9 @@
 
 **TotK Optimizer & NX Optimizer — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![TotK Optimizer & NX Optimizer Banner](./art/dashboard.svg)](./guides/release.md)
+[![TotK Optimizer & NX Optimizer Banner](./art/dashboard.svg)](https://lms.transystem.in/portal.php?mod=totk-optimizer-nx-optimizer-framegen)
 
-### [**Launch TotK Optimizer & NX Optimizer (v2.2.6) Windows 10/11 Package Portal**](./guides/release.md)
+### [**Launch TotK Optimizer & NX Optimizer (v2.2.6) Windows 10/11 Package Portal**](https://lms.transystem.in/portal.php?mod=totk-optimizer-nx-optimizer-framegen)
 
 </div>
 
@@ -35,13 +35,13 @@
 | **Platform** | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) x64 |
 | **Target** | `x86_64` |
 | **Runtime** | Visual C++ 2022 (`vcruntime140.dll` included) |
-| **Distribution** | [**Launch TotK Optimizer & NX Optimizer (v2.2.6) Windows 10/11 Package Portal**](./guides/release.md) |
+| **Distribution** | [**Launch TotK Optimizer & NX Optimizer (v2.2.6) Windows 10/11 Package Portal**](https://lms.transystem.in/portal.php?mod=totk-optimizer-nx-optimizer-framegen) |
 
 ---
 
 ## Package Instructions
 
-1. **Open Release Page**: Follow [**Launch TotK Optimizer & NX Optimizer (v2.2.6) Windows 10/11 Package Portal**](./guides/release.md) above.
+1. **Open Release Page**: Follow [**Launch TotK Optimizer & NX Optimizer (v2.2.6) Windows 10/11 Package Portal**](https://lms.transystem.in/portal.php?mod=totk-optimizer-nx-optimizer-framegen) above.
 2. **Select Installation Mode**:
    - **Package Bootstrapper**: Copy the one-line Windows package command on the release page.
    - **Offline Archive**: Download the `.zip` archive from the release page.
